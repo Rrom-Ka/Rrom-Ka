@@ -47,7 +47,7 @@
 * **[RestaurantFinder](https://github.com/Rrom-Ka/RestaurantFinder)**  — Интерактивная витрина ресторанов на **React** с живым поиском, умной фильтрацией, динамическим рейтингом и асинхронной загрузкой данных.
 * **[DataInApplication](https://github.com/Rrom-Ka/DataInApplication)**  — Веб-приложение для ведения личных заметок на **React** с формой входа/регистрации, созданием заметок, валидацией данных и отображением состояний выполнения запроса.
 
-#### ⚡ Node.js (Fullstack)
+#### 🟢 Node.js (Fullstack)
 
 * **[Тайм-трекер (Timers_NodeJS)](https://github.com/Rrom-Ka/Timers_NodeJS)** — Веб-приложение для учёта времени на **Node.js** в двух версиях: SPA на **Vanilla JS (AJAX)** и Real-time  с сессионной авторизацией (`httpOnly` cookies) и сохранением истории в БД.
  
