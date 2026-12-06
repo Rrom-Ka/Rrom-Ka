@@ -47,9 +47,13 @@
 * **[RestaurantFinder](https://github.com/Rrom-Ka/RestaurantFinder)**  — Интерактивная витрина ресторанов на **React** с живым поиском, умной фильтрацией, динамическим рейтингом и асинхронной загрузкой данных.
 * **[DataInApplication](https://github.com/Rrom-Ka/DataInApplication)**  — Веб-приложение для ведения личных заметок на **React** с формой входа/регистрации, созданием заметок, валидацией данных и отображением состояний выполнения запроса.
 
-#### ⚡ JavaScript (ES6+) и Node.js (Fullstack)
-* **[CRM-система управления клиентами](https://github.com/Rrom-Ka/CRM_JS)** — SPA на **Vanilla JS** и **REST API**: полный цикл CRUD, многоуровневая сортировка, живой поиск с автодополнением с клавиатуры, динамические контакты и валидация форм.
+#### ⚡ Node.js (Fullstack)
+
 * **[Тайм-трекер (Timers_NodeJS)](https://github.com/Rrom-Ka/Timers_NodeJS)** — Веб-приложение для учёта времени на **Node.js** в двух версиях: SPA на **Vanilla JS (AJAX)** и Real-time  с сессионной авторизацией (`httpOnly` cookies) и сохранением истории в БД.
+ 
+#### ⚡ JavaScript (ES6+) и Node.js (Fullstack)
+
+* **[CRM-система управления клиентами](https://github.com/Rrom-Ka/CRM_JS)** — SPA на **Vanilla JS** и **REST API**: полный цикл CRUD, многоуровневая сортировка, живой поиск с автодополнением с клавиатуры, динамические контакты и валидация форм.
 * **[Система учёта студентов (student-server)](https://github.com/Rrom-Ka/student-server)** — Веб-приложение на **Vanilla JS**, **Bootstrap** и **Node.js REST API** с полным CRUD, трёхуровневой сортировкой, фильтрацией и авторасчётом возраста и курса.
 * **[Fullstack TODO App](https://github.com/Rrom-Ka/todo-server)** — Менеджер задач с сервером на чистом **Node.js** (`http`, `fs`) без фреймворков, REST API и хранением данных в JSON.
 
