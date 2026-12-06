@@ -51,7 +51,7 @@
 
 * **[Тайм-трекер (Timers_NodeJS)](https://github.com/Rrom-Ka/Timers_NodeJS)** — Веб-приложение для учёта времени на **Node.js** в двух версиях: SPA на **Vanilla JS (AJAX)** и Real-time  с сессионной авторизацией (`httpOnly` cookies) и сохранением истории в БД.
  
-#### ⚡ JavaScript (ES6+) и Node.js (Fullstack)
+#### ⚡ JavaScript (ES6+)
 
 * **[CRM-система управления клиентами](https://github.com/Rrom-Ka/CRM_JS)** — SPA на **Vanilla JS** и **REST API**: полный цикл CRUD, многоуровневая сортировка, живой поиск с автодополнением с клавиатуры, динамические контакты и валидация форм.
 * **[Система учёта студентов (student-server)](https://github.com/Rrom-Ka/student-server)** — Веб-приложение на **Vanilla JS**, **Bootstrap** и **Node.js REST API** с полным CRUD, трёхуровневой сортировкой, фильтрацией и авторасчётом возраста и курса.
