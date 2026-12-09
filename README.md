@@ -54,8 +54,8 @@
 #### ⚡ JavaScript (ES6+)
 
 * **[CRM-система управления клиентами](https://github.com/Rrom-Ka/CRM_JS)** — SPA на **Vanilla JS** и **REST API**: полный цикл CRUD, многоуровневая сортировка, живой поиск с автодополнением с клавиатуры, динамические контакты и валидация форм.
-* **[Система учёта студентов (student-server)](https://github.com/Rrom-Ka/student-server)** — Веб-приложение на **Vanilla JS**, **Bootstrap** и **Node.js REST API** с полным CRUD, трёхуровневой сортировкой, фильтрацией и авторасчётом возраста и курса.
-* **[Fullstack TODO App](https://github.com/Rrom-Ka/todo-server)** — Менеджер задач с сервером на чистом **Node.js** (`http`, `fs`) без фреймворков, REST API и хранением данных в JSON.
+* **[Система учёта студентов (student-server)](https://github.com/Rrom-Ka/student-server)** — Веб-приложение на **Vanilla JS**, **Bootstrap** и **REST API** с полным CRUD, трёхуровневой сортировкой, фильтрацией и авторасчётом возраста и курса.
+* **[TODO App](https://github.com/Rrom-Ka/todo-server)** — Менеджер задач  (`http`, `fs`) без фреймворков, REST API и хранением данных в JSON.
 
 #### 🎨 Адаптивная вёрстка и сборка
 * **[Blanchard — Художественная галерея](https://github.com/Rrom-Ka/Blanchard)** — Адаптивный лендинг на **HTML5**, **CSS3** и **JS**: три независимых слайдера (`Swiper.js`), аккордеоны, табы, модальные окна, интеграция **Яндекс Карт** и отправка заявок через **PHP / PHPMailer**.
